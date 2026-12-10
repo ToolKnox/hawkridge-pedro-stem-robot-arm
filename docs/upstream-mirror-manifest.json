@@ -1,0 +1,880 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/almtzr/Pedro3DFiles",
+ "commit": "856d275f2052c5a1db6b48f75df08780bedc8162",
+ "tree": "d99c8a93f3a92dac9574f3e92b116aacba0a46b2",
+ "commit_date": "2026-12-07T12:33:23Z",
+ "repos": [
+  {
+   "repo": "https://github.com/almtzr/Pedro3DFiles",
+   "commit": "856d275f2052c5a1db6b48f75df08780bedc8162",
+   "tree": "d99c8a93f3a92dac9574f3e92b116aacba0a46b2",
+   "commit_date": "2026-12-07T12:33:23Z",
+   "subdir": ".",
+   "excluded_reason": "bulky animated GIFs (print/mode demos, up to 24 MB each); linked from the upstream README instead"
+  },
+  {
+   "repo": "https://github.com/almtzr/PedroBoard",
+   "commit": "4fba166302c4157156986bdc52918ee8f152851e",
+   "tree": "1b0c0b0767a1f40fa203c8b144c22141c2c8dc05",
+   "commit_date": "2026-09-06T10:09:24Z",
+   "subdir": "companion-repos/PedroBoard",
+   "excluded_reason": null
+  },
+  {
+   "repo": "https://github.com/almtzr/PedroFirmware",
+   "commit": "56c125d1595b02adb40bd4b3b5c7d5b5c1318080",
+   "tree": "890e9c5cae3ae946f05dfda815dd151bb638d3c3",
+   "commit_date": "2026-09-14T19:56:14Z",
+   "subdir": "companion-repos/PedroFirmware",
+   "excluded_reason": null
+  },
+  {
+   "repo": "https://github.com/almtzr/PedroSTEMLessons",
+   "commit": "a46a492e1e2bb9895b31f42bcfcfffc44e0c8f05",
+   "tree": "f167b18ee0aed3cbb61b6c8d7b368e0276d8396e",
+   "commit_date": "2026-12-07T15:18:00Z",
+   "subdir": "companion-repos/PedroSTEMLessons",
+   "excluded_reason": "French duplicate of the lesson book and the classroom certificate/badge PDFs (47 MB + 3.8 MB, not needed for the build); linked upstream"
+  }
+ ],
+ "files": [
+  {
+   "path": "LICENSE",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 11357,
+   "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "path": "README.md",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 3009,
+   "git_blob_sha": "b1456db937e8a3ae6d6cb2859c05a4e08e1e948f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "74632e337eb58f9dd77f4dc204b6ca271949b676f5e39c6c044ae6bfc0eccbcc"
+  },
+  {
+   "path": "img/1.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 1543517,
+   "git_blob_sha": "fc1fc846b9e97b4f69b270a7bfe4de0c7fd3eb40",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f5db1e0a4b64ff25c75100a80c18d7e4978ec8cf6010c46a4c5bb7736fb6bc78"
+  },
+  {
+   "path": "img/2.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 1508329,
+   "git_blob_sha": "e5f06811409bbe77d390827990ae5578613657ea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "54134d240dd9d3fcb9194919a26f3227bb6bf6f7ad66e5d62e694ae406f0f739"
+  },
+  {
+   "path": "img/discord_logo.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 84222,
+   "git_blob_sha": "54bbf2632bb38434448e302c978b141902fd995f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f766cff184b6d2e048b7f95fca0eb8815e669f306d8217b626f20a0a1f0ccc2b"
+  },
+  {
+   "path": "img/kickstarter.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 26887,
+   "git_blob_sha": "ff19bce58de0376709a8cb6f05be75fe46f7a64a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d78be0d06e6f7c70e8b7f2c61b9d3de5ef9facca49c018e2c91604d7ce5bbc5"
+  },
+  {
+   "path": "img/pedro_badges.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 1262556,
+   "git_blob_sha": "9ee21b30086fae4c20667144b9ce3ba165302e7e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fd014461872b7c9c1a0278722815b056640996160e1c91e345f2a12d18716919"
+  },
+  {
+   "path": "img/pedro_kit.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 2143708,
+   "git_blob_sha": "aca18ebf78d24aefdcf33a57e46ffbcf0a17aaee",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d37ff6d5cd1e8d35758a201e656bd8faebdc37f9191284c5ae42e814cbf859b"
+  },
+  {
+   "path": "img/pedro_logo.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 52880,
+   "git_blob_sha": "9d206e26a470ea59a79eaccd6f6f95129cc3ef34",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a3c58730dcdb6af1e22d1e6ef89d4d4b281caf3c193879aa97420609cbb25174"
+  },
+  {
+   "path": "img/pedro_maker.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 919578,
+   "git_blob_sha": "a30dc36fe804fdcac01efc7574f2455112289535",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ccb62b58328f107c486aece87e3512af2283ae54f9cec4841b62a245df297f6"
+  },
+  {
+   "path": "img/pedro_oshw.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 40724,
+   "git_blob_sha": "52648b11d0beb3a99ef13de2782b89c0169e3518",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ad0918a35db59aa69a26cab1b1390c2f996a5535400fb915c3cfe64f5c9218a5"
+  },
+  {
+   "path": "img/vote_for_pedro.jpeg",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 53183,
+   "git_blob_sha": "e63ad7db35ed98e6dcdd850c4342980a5d66c818",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "df34cbeb9e13b34918262ca14106fa6927aef6f2af7008cc372dcd8bc2923140"
+  },
+  {
+   "path": "img/workshop.jpg",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 420094,
+   "git_blob_sha": "eb10f1b59dce72f421ea5d564d9759ca089a7c13",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f819a222f7a6f1978712f66b45cf073469eb9a3ecada9b629b76874cf850baf1"
+  },
+  {
+   "path": "img/wrkp-11.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 89678,
+   "git_blob_sha": "4e059f4ddd70af334bb4581bea7b23569e1246ef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "abfa83848e8f75785fe2b59d63f4d408fd7a70d653a1d07495baf78b1223e3e4"
+  },
+  {
+   "path": "img/wrkp-12.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 71723,
+   "git_blob_sha": "29a4047ed2b2802dcdc75de70629ae00115de7a9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "31ff8295b668aa774ce351c2ca083f6f16876fdc866391e73b90c391de1e5810"
+  },
+  {
+   "path": "img/wrkp-13.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 92211,
+   "git_blob_sha": "74ccceee310ec60ff59822194575287a61b2750e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "681c28e4f23747ccb6cf0f47333127f923dc5c51ba8ec9d8c58d2f26427cc932"
+  },
+  {
+   "path": "img/wrkp-14.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 69856,
+   "git_blob_sha": "5b1e2b3f0e9e9f3980db4bccacb6fe145c4f124d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cb411f1da5e9c4cc8bf5e0ab167e1ac36ee02accbcecd60eb3f396d89abec378"
+  },
+  {
+   "path": "img/wrkp-15.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 61768,
+   "git_blob_sha": "4d0fbd67bc25bd315fd1f150a592ec58e780a6f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "23be5a7e9f135dca14bbdf5c038230d2b7d66c0ad5ef0c0a9bd666f8e9d12b7b"
+  },
+  {
+   "path": "img/wrkp-16.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 97631,
+   "git_blob_sha": "6f46e3dd0e30a25f1a1c46f589b9d1bb2d964ec2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "00d6a608f2906f0f1821a8b272ee7a0483cbb4c54c2a275aa3610d050e43eae7"
+  },
+  {
+   "path": "img/wrkp-21.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 34902,
+   "git_blob_sha": "b6844ccb0200b1feb1638f62db68d78b368e9762",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "19d8e0571b7e8c4e76ded11df0e8f638a4a63b963e934d5619fa2142708b5340"
+  },
+  {
+   "path": "img/wrkp-22.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 43343,
+   "git_blob_sha": "8553a95d212fde262d4f561df6d8d481854b11de",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "82e41d612a4586a47f89c399fdb7308480b4ca126c586ef6a0e0bfbe980d3191"
+  },
+  {
+   "path": "img/wrkp-23.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 68316,
+   "git_blob_sha": "5c14e2e2d266927b0a3f24931ca8ce4e4de15f3c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e3574a152211a83495adf73e7e6319a8a4c7d5a0223e2baabf88236c83a553bf"
+  },
+  {
+   "path": "img/wrkp-24.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 45450,
+   "git_blob_sha": "8435bbb4fbd4c1e3e6447403c166284ab9bce47e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea472cd979a8e84effc59cc5c4af2d8816c7ffc4353e6a6cc5a1c4b6520f93f0"
+  },
+  {
+   "path": "img/wrkp-25.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 83764,
+   "git_blob_sha": "9a034c312703bc1fec478189179ec933888d8220",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d8c49c154bdac6736992d13126e6e45936d390410aae18dd02e6670dc016d2a9"
+  },
+  {
+   "path": "img/wrkp-26.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 81627,
+   "git_blob_sha": "71bf4f2ef90f7c9d367ec7af7ed6e19f0259a907",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "378f14b631ec744571004c499c851b900a000446b96fb3319300e3640fc78202"
+  },
+  {
+   "path": "img/wrkp-27.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 67232,
+   "git_blob_sha": "375e8ad1a8674e532237d67243c3d08f962dd4a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "03d9b4f8bbf3bc403f3b1bc73b67935c1162f3319b4e6cd37b1f5f3e89b28819"
+  },
+  {
+   "path": "img/wrkp-28.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 64170,
+   "git_blob_sha": "fd3c1394511eb5f1870cbdd8b234b8d0608c4b14",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a07d27f82e4105b071904e2e6d3b4f35314d65663c04b3f9e6963543c2f1b7e5"
+  },
+  {
+   "path": "img/wrkp-31.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 52392,
+   "git_blob_sha": "5ba07e441441ae6c847ffb3005da8d259846c501",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cfde1ae1dd8106f53d642d721e20a4a8389ad56bb8a4ee5095f0330270d53f17"
+  },
+  {
+   "path": "img/wrkp-32.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 100667,
+   "git_blob_sha": "8075c55d124e59559fe7727ec6bd9a0e6da15ed4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "765f292acf46fd0d43dcc0ee2f4c63f64bbf84d2fc957b6842700a5195ce8d19"
+  },
+  {
+   "path": "img/wrkp-33.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 115774,
+   "git_blob_sha": "3abad9c34ba7efd41104d46cec1511bf098aa9fe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "668d83d2a484b97da0461a27b7a10825918b65160b2fed4884f20c1b5217c783"
+  },
+  {
+   "path": "img/wrkp-34.png",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 74776,
+   "git_blob_sha": "05ebe495c6c66835818e69c88ffdd0d7cb6acdaf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5d3061e810cf4f958a72955cf348bc5fc39d6825a6e3bd2e4233e7880aaf96eb"
+  },
+  {
+   "path": "stl/ARM.stl",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 1448534,
+   "git_blob_sha": "659b342167daf1d7614b88310531463470e32408",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3a6c30f89d7476adde140e09ae9888a2404bf85aa3e380e73279cb06fbc6cb3b"
+  },
+  {
+   "path": "stl/BASE.stl",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 103584,
+   "git_blob_sha": "e072bea491b7ed750f8df0ac22ce3144bcb555ca",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0437fdabb0e9aa369a69a9ed75a4e89d3630756b2b53b869ec91bf710c521283"
+  },
+  {
+   "path": "stl/CHANGELOG.md",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 476,
+   "git_blob_sha": "732dc9d5ec06c30fc9052ed714300742f2e42c53",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "04009a0cf385c3d7772c98b9b94f7658da665d78555318619dfe94cd79aa1f32"
+  },
+  {
+   "path": "stl/GEAR.stl",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 8305384,
+   "git_blob_sha": "7c9f27c74ab669efc56f37e9bab899c813973421",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7501c5002a4cb7655bd4fb02dc61aec5280f6175ce9fbb9177a00664c3cf4775"
+  },
+  {
+   "path": "stl/SERVO.stl",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 1981684,
+   "git_blob_sha": "6182b0d0069b8b223664bb5489c9f234fe5d112e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0d18d6ce0aee5db7cfa82f6b69bcc5071de65f9d8db5d36d04c32c198a0af7aa"
+  },
+  {
+   "path": "stp/ARM.stp",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 8701142,
+   "git_blob_sha": "a99b16ffd1241b831adce936c325846c7fb20fba",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "728ff3881b4159d4251a1a81167399a0b24a903bdd7849b4ea0ec70f0dc99ce4"
+  },
+  {
+   "path": "stp/BASE.stp",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 583723,
+   "git_blob_sha": "bb685f5346ec56b59a04c1f3e83dd8e1113c338e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b9946ee94afe69a5a47b29713e86b3450ced2351aa1c857ce791a43aeb422e8"
+  },
+  {
+   "path": "stp/GEAR.stp",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 50928960,
+   "git_blob_sha": "c10a439e33784a258a47d08699c7ea2d066779e8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "04daf9d40692f3042a04ab4dac734a3d0814ebfab5197ec3ca701abdf41c1f90"
+  },
+  {
+   "path": "stp/SERVO.stp",
+   "repo": "almtzr/Pedro3DFiles",
+   "bytes": 12028547,
+   "git_blob_sha": "b0f6de2ed2a1653c93498bbe381eb99bd10e3833",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d6923434531e8ccaf5da19e4d8c3f5e0927f214c8ec37417eb90cecf7b6ac880"
+  },
+  {
+   "path": "companion-repos/PedroBoard/LICENSE",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 11357,
+   "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "path": "companion-repos/PedroBoard/README.md",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 4881,
+   "git_blob_sha": "09be72d88889c6cc1402538bd9a40e4d6051cd90",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "abf30b52046f00e24bfbc70922e86b4c8065e5f4b79b88e59c86b94ee64b297b"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev2/rev2.1/BOM_pedro_rev2.1.csv",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 11944,
+   "git_blob_sha": "d9b264a0fe7c35d8fb12790638425668b76aa596",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ca0e31fb2e6aeced6be79f6e45aa5309ca145e4addbae04a0cb13d89f97dd731"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev2/rev2.1/Gerber_pedro_rev2.1.zip",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 161813,
+   "git_blob_sha": "7d6b5104ccea94bfcb6c93a4f9b22a333ed8e1b4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9c923643efa612e72052b7702d5cbfc2cf8a41ce573c61c961e519142ffcdc47"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev2/rev2.1/PickAndPlace_pedro_rev2.1.csv",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 21282,
+   "git_blob_sha": "51b49bc675e1bdeb5cde964d765dde5485c7f475",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "41c688225332e99a5135894e8324cb86bb1796c28945a1aad0468dae051c9405"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev3.1/BOM.csv",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 25518,
+   "git_blob_sha": "d6bc8f53f1b0c14c0e8eaacd336edd4bedf6c379",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dc71e01488c94462a06ad6cd912d56e606d0e064c3b857b70c93cb4200dbd3d8"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev3.1/CPL.csv",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 22480,
+   "git_blob_sha": "59207482e34ce438227e15c892f7d0ef70a6b9b5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0c57331beade4c73d97f005251d999527ca4aa75ead456bab5c36b0b78b1d380"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev3.1/Gerber_pedro_rev3.1.zip",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 3473023,
+   "git_blob_sha": "1e9ee11ecca0e197ff5cf8ecb0d801c2244ee625",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5a0a4e86110dc4c948616f5a723d93d45822803ab508cc4bff5610093406dee0"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev3/BOM_pedro_rev3.csv",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 11946,
+   "git_blob_sha": "37adc97ab9c80cb59d28976ea8b12b2e21b9a117",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1fbcaa66ecb07241f0ed9cd8dea07280bf062e4a62c54f675d354e14dcb8aed8"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev3/Gerber_pedro_rev3.zip",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 186013,
+   "git_blob_sha": "a47075f669300dd725ab44e14c242a4e8001991e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2ac9c59ba5def0926bbd618d4ca22bf0fce72422e36124eef568a82b99a2216a"
+  },
+  {
+   "path": "companion-repos/PedroBoard/gerber_files/PedroBoard_Rev3/PickAndPlace_pedro_rev3.csv",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 22728,
+   "git_blob_sha": "f8503782d01c6a77923653f6d28e33aa28b77935",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6efd6f86af7a019888b457c0e405e9424bfc9923253db8db314258cb316ad942"
+  },
+  {
+   "path": "companion-repos/PedroBoard/img/Spec_Board_Rev3.png",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 426421,
+   "git_blob_sha": "610ac0e2394edb1aa1f2f94751257bb7f6f54047",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "789f9762a2dbfa3baa02af42dc3afa65a66722a0196e25b157b7b14c956dbfb8"
+  },
+  {
+   "path": "companion-repos/PedroBoard/img/boardRev3.png",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 164071,
+   "git_blob_sha": "6a068ecbd27a508d64e4a579da2d86c92e37df1d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e59ebcba7b170fff4e7a3fe798650f6bba9aeebdf6962a7a8e317b055d7820e0"
+  },
+  {
+   "path": "companion-repos/PedroBoard/img/mapping.png",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 114906,
+   "git_blob_sha": "885ce31101c87f79494c2d69663831e75adf2e35",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "10b3c673e2982fb775d09f997575fc18dcf90f0e421e0ae9a812cd7ae016b21d"
+  },
+  {
+   "path": "companion-repos/PedroBoard/img/pedro_board_rev3.png",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 2538516,
+   "git_blob_sha": "3e4460dcd30300b692a45e887074181f73130c59",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90265b026278e629e89a66a921b6c592226848323a76e8a6cddea315b62ba9e3"
+  },
+  {
+   "path": "companion-repos/PedroBoard/img/pedro_board_size.png",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 520711,
+   "git_blob_sha": "dc7d75be94f797380260754b4cdb1e144ee187fe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f61ef437952547ecc51c73a8d5e6a994d0a34b40dc2fbd44b9734b595d759d12"
+  },
+  {
+   "path": "companion-repos/PedroBoard/img/pedro_bootloader_wiring.png",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 365791,
+   "git_blob_sha": "b2cefaf17667c5244e95d12e763d2f906b4a27a6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2c78f071f69c5745a0791a0d0956bae091f6a143fbbf64cd15fe81d7821e3715"
+  },
+  {
+   "path": "companion-repos/PedroBoard/img/pedro_robot.png",
+   "repo": "almtzr/PedroBoard",
+   "bytes": 1662167,
+   "git_blob_sha": "abb7008f5529f33bb3fa4df50fcdefe280d176f9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e82e40ecd49bd8f5d77c708cfb3bacc8a66bb30303a02667d9e4f04c37c59351"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/LICENSE",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 11357,
+   "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/README.md",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 7992,
+   "git_blob_sha": "17cd715d58bf6f5e5493d71ea51dfad8461094ad",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b7a678cbcb2c9bf27bdc2358570f0e4025d1aabf71e144c93088c85ca3fc31c"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/examples/Pedro/Pedro.ino",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 1277,
+   "git_blob_sha": "b4065226c983d6f113dbaa7f4f79a277916e5781",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5de2e9740753f31d46beacdce69c0dcb50994fb1c5cb0f407dcbf310b3f07420"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/img/1.png",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 253055,
+   "git_blob_sha": "a1da7de6659fa0458137c557d805f157c1dcd4ec",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "703494489ddb1262a0bf13742ddb31923997f0f780f3c7c527a545d7759f255f"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/img/2.png",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 183241,
+   "git_blob_sha": "ff3f98535f34955c14e56ffa0fe824b323456f1d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "adfa07741e7c2a4f0fd06f77215872d0036be207fbb9d517e6bf5eb83f06f9a3"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/img/3.png",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 192469,
+   "git_blob_sha": "36e701ee756eb37bcf9e11b74fdc172508f0eb35",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d69b5bc89703a9ee7911dbbd68962cfbe8fa80e832d36c450f116cf6866d0d9a"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/img/4.png",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 178359,
+   "git_blob_sha": "1e3d32065da197bf27f0b14d815603d96a5f2164",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c26166c51dcef3ca4a5742cc4b5da13c12d0b6189680fcdafead530b6e053e8b"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/img/5.png",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 122521,
+   "git_blob_sha": "8659a5942f8621ef0791d9699b433de3a22ce2ef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c9e5669bd0bdaff799a096a16e5160f53204417cd728cb41a6d6f618be7d9e1b"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/library.properties",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 327,
+   "git_blob_sha": "bfbad9c0e5968a0ebb80277c952d5d273c3e6335",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f572fdc24ab4e7f2424516c718ddd03a5f7237ba7092dc02939179b2a4649007"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/PedroFirmware.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 294,
+   "git_blob_sha": "e131dc11d337fb60eff40bfdc13c781b49bd10d9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d7f2a6c77a534725b9314ebb6f1c57fbb3a4a56f5557e5fd4305c52875101662"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/config/Config.cpp",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 76,
+   "git_blob_sha": "0d81ccaa260e4a67a9f4de4c519c13e344c8c12d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fea67e4c30acc11bfb3b9c81b266b42b5c5ef65a1374f61dcb2bfa88d0164440"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/config/Config.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 1739,
+   "git_blob_sha": "9c872071b0c53148ea932d724fc419d9454b2b7b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "24b38178a84a687280824839a734669f93416aa940cc52b55e31be46b74c5e14"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageButton.cpp",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 1815,
+   "git_blob_sha": "f24c66535fdcf1612923451e0706bf2aa9dd6470",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4f4ac5ae8f6e3883d1627863af7cb0f4f6cfe1e667ef3eb817920a6c2917bbb6"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageButton.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 1012,
+   "git_blob_sha": "ef8aab53074e7d1adfacf1eebfc4a8fd993b20ef",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3160cc3a678c79e2c7cc730c501f0d3016e29c41ceb81607ee64c5b1c01c1a3a"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageDisplay.cpp",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 10733,
+   "git_blob_sha": "ffec4d9c0844120c2733fea284605b6a971edd58",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "444c91b60e124a973b18108aa769f39ab22ac423c1aeaedef51ae7f3da658fdf"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageDisplay.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 1279,
+   "git_blob_sha": "983158936edfb01481b1881a3f96d7e94966dd0f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a1bbf82be971849cf1a3e455446533c921006e667495c5cf564ae4d5ce8d0df3"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageMove.cpp",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 3442,
+   "git_blob_sha": "ef6e784c580f1a63c6c3a0ca2476c45af0ce438b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "559833e0967e447fcefdbdceb9a87953c6a5409aa747f002bf3175c14ad20bf2"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageMove.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 793,
+   "git_blob_sha": "513c105fb050ff102e9ad263e19fdac31ca064ea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "785bade2f86364148316336b01f22b08a4bb3b1b1ae4038f5140f3d5acf1ed82"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageState.cpp",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 16965,
+   "git_blob_sha": "25fa035cfbd00d3915e70a9fad4bf54efacf2c25",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4f3b5d9957ac7994dd0569b39415f3e5670c3121734fcf5b50828aa6bf0964af"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/core/ManageState.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 1979,
+   "git_blob_sha": "55c4da9557f380b7bc6fa081eca3b9c5f812b033",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9aa03193d7ff2896c6b18f15a28020b6c2aec6c7667d0558602e5f8a5174353a"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/modes/ModeRadio.cpp",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 2037,
+   "git_blob_sha": "6e0fcfb10cd06e3f252db32cc09c0d4b58d3a81a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2fc665ac4ac64d1f760129cf0258ee9a2634c80ff38f8d1b6a785153a1fcfe27"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/modes/ModeRadio.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 559,
+   "git_blob_sha": "e9208e2ed8d13aaccf4f511f1fb38e8583b4a91b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "80c95c931dbc9ce6b22b0cee7f86eaa3cd076e3b6c9ed1fbcbcf5c26709d7553"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/modes/ModeUART.cpp",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 3028,
+   "git_blob_sha": "6c9a9fdc32f0a775f605a40b3797d4991fb7a31d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "337ae5a681f636b8acea6acb2a540bca321b9e8caa32f1f1210b81d33eac5df1"
+  },
+  {
+   "path": "companion-repos/PedroFirmware/src/modes/ModeUART.h",
+   "repo": "almtzr/PedroFirmware",
+   "bytes": 611,
+   "git_blob_sha": "4302845ca13b4c43a4b38cb0a9dcd8ea4862ea57",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "98d33a0af92e85196c1ae1d833aade11c7439d612e6316356d95c4e55d06de09"
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/LICENSE",
+   "repo": "almtzr/PedroSTEMLessons",
+   "bytes": 11357,
+   "git_blob_sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/README.md",
+   "repo": "almtzr/PedroSTEMLessons",
+   "bytes": 1239,
+   "git_blob_sha": "28b406f48011649bc9fad90af841d8f06eb0d35a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f25e7efd8a475862f6346455e5d9080a513c1644a04af96890584c4a1182f22a"
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/img/pedro_certificate.png",
+   "repo": "almtzr/PedroSTEMLessons",
+   "bytes": 1818216,
+   "git_blob_sha": "4dfba80c4221bdfaaa4bf184e80fdcb69d9f02e2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b32456e92900a0c8877f1c33d0b275e3d5ba0221e89a927ad50e9b6f191b22a5"
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/img/workshop.jpg",
+   "repo": "almtzr/PedroSTEMLessons",
+   "bytes": 420094,
+   "git_blob_sha": "eb10f1b59dce72f421ea5d564d9759ca089a7c13",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f819a222f7a6f1978712f66b45cf073469eb9a3ecada9b629b76874cf850baf1"
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/stem_lessons/pedro_stem_en.pdf",
+   "repo": "almtzr/PedroSTEMLessons",
+   "bytes": 46887205,
+   "git_blob_sha": "3525d19b5e01a98430d159555acd28986fb552c0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3462ff299e3d757796fc28ee58db04119a45f8bacbcd281002d1ad192be1e47c"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": [],
+ "excluded_from_mirror": [
+  {
+   "path": "img/bluetooth_mode.gif",
+   "bytes": 24085243
+  },
+  {
+   "path": "img/manual_mode.gif",
+   "bytes": 4830478
+  },
+  {
+   "path": "img/pedro_gear.gif",
+   "bytes": 4832614
+  },
+  {
+   "path": "img/print_arm.gif",
+   "bytes": 4597331
+  },
+  {
+   "path": "img/print_base.gif",
+   "bytes": 4612676
+  },
+  {
+   "path": "img/print_servo.gif",
+   "bytes": 4457354
+  },
+  {
+   "path": "img/radio_mode.gif",
+   "bytes": 3135127
+  },
+  {
+   "path": "img/repeat_mode.gif",
+   "bytes": 6332184
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/certificate/badges.pdf",
+   "bytes": 1209711
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/certificate/certificate_en.pdf",
+   "bytes": 1293130
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/certificate/certificate_fr.pdf",
+   "bytes": 1293598
+  },
+  {
+   "path": "companion-repos/PedroSTEMLessons/stem_lessons/pedro_stem_fr.pdf",
+   "bytes": 47043982
+  }
+ ],
+ "excluded_reason": "Pedro3DFiles: bulky animated GIFs (print/mode demos, up to 24 MB each); linked from the upstream README instead; PedroSTEMLessons: French duplicate of the lesson book and the classroom certificate/badge PDFs (47 MB + 3.8 MB, not needed for the build); linked upstream"
+}
