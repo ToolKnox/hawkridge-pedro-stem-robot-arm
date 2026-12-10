@@ -122,6 +122,8 @@ Plug the Micro-USB cable into any USB charger or computer port. The CR LED shows
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-pedro-stem-robot-arm/bill-of-material.html) - click straight through to each part.
+- More Hawkridge builds: [browse every project with its parts list](https://toolknox.github.io/?utm_source=github&utm_medium=readme&utm_campaign=pedro-stem-robot-arm)
 - [Bill of Material (PDF)](docs/Pedro%204-Axis%20STEM%20Robot%20Arm%20with%20Planetary%20Gears%20-%20remix%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/Pedro%204-Axis%20STEM%20Robot%20Arm%20with%20Planetary%20Gears%20-%20remix%20-%20Build%20Guide.pdf)
 
